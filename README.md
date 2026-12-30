@@ -8,7 +8,7 @@ book an appointment, and get an instant answer — even at 23:00, when nobody is
 at the phone. When a customer wants an appointment, the chat collects their
 name and phone number so the business never loses the enquiry.
 
-**▶ Live demo:** https://ghost123-ops.github.io/ai-chatbot-small-business/
+**▶ Live demo:** https://voltphantom.github.io/ai-chatbot-small-business/
 (BG/EN/한국어 toggle at the top, or add `?lang=en` / `?lang=ko` — the Korean
 version loads Korean demo business data: name, Seoul address, services in ₩ and FAQ)
 **YouTube:** https://www.youtube.com/@Nuri230
@@ -61,7 +61,7 @@ for every client you bring — recurring, for as long as they stay subscribed
 code that is recorded with every enquiry, and commissions are calculated
 from those records.
 Details and the sign-up form: [Partners page](partners.html) ·
-live: https://ghost123-ops.github.io/ai-chatbot-small-business/partners.html
+live: https://voltphantom.github.io/ai-chatbot-small-business/partners.html
 
 ## How it works
 
@@ -203,7 +203,7 @@ The production backend is private and is not part of this repo.
 - Email: voltaichatbot@gmail.com
 - Facebook Page: https://www.facebook.com/voltaichatbot
 - Instagram: https://www.instagram.com/aibot.business/
-- Live demo: https://ghost123-ops.github.io/ai-chatbot-small-business/
+- Live demo: https://voltphantom.github.io/ai-chatbot-small-business/
 
 ---
 
@@ -215,7 +215,7 @@ Volt AI Chatbot — лек чат за бизнеси на 8 езика (bg, en,
 Става за салон, барбършоп, магазин, ресторант, автосервиз, клиника, хотел,
 агенция за имоти, онлайн магазин, курсове и услуги.
 
-- **Демо:** https://ghost123-ops.github.io/ai-chatbot-small-business/ —
+- **Демо:** https://voltphantom.github.io/ai-chatbot-small-business/ —
   готови отговори по ключови думи, за тест пред клиенти; корейската версия е
   на `?lang=ko` с корейски демо данни.
 - **Пълна версия:** частен backend (не е в това публично репо) свързва чата с
