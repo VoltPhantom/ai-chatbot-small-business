@@ -185,10 +185,8 @@ and nothing is stored in the browser.
 
 The production backend is private and is not part of this repo.
 
-## Roadmap — upcoming AI upgrades
+## Roadmap — planned improvements
 
-- 🤖 **Real AI model** connected by default (Google Gemini; answers only
-  from business data, in the customer's language)
 - 🎙️ **Voice** — customers talk to the chat, the chat talks back
 - 💬 **WhatsApp / Instagram / Messenger** — the same assistant in the channels
   customers already use, with a shared inbox for the owner
@@ -197,6 +195,19 @@ The production backend is private and is not part of this repo.
 - 📊 **Analytics** — top questions, leads per week, conversion tracking
 - 🗂️ **CRM integrations** — leads straight into the tools the business uses
 - 🌍 **More languages** and per-business tone/personality settings
+
+## Feedback, bug reports & contributions
+
+Have you tried Volt AI Chatbot? **Honest feedback is welcome — positive or critical.**
+Please tell us what you tested, which language you used, and what worked or did not work.
+
+- **Report a bug:** [Open a bug report](https://github.com/VoltPhantom/ai-chatbot-small-business/issues/new?template=bug_report.yml).
+- **Suggest an improvement:** [Request a feature](https://github.com/VoltPhantom/ai-chatbot-small-business/issues/new?template=feature_request.yml).
+- **Review the project:** open an issue and describe your real experience with the demo. Please do not post private customer information.
+- **Contribute code:** read [CONTRIBUTING.md](CONTRIBUTING.md), then submit a pull request.
+- **Support the project:** if it is useful to you, consider giving this repository a ⭐ Star or sharing it with another developer.
+
+This public repository contains the website, demo widget and tests. The production backend is private and is not included here. Do not submit API keys, passwords, phone numbers, customer records or other secrets in issues or pull requests.
 
 ## Contact
 
