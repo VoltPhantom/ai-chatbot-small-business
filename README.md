@@ -1,5 +1,9 @@
 # Volt AI Chatbot — AI Receptionist for Businesses
 
+![Automated tests](https://github.com/VoltPhantom/ai-chatbot-small-business/actions/workflows/tests.yml/badge.svg?branch=main)
+
+![Volt AI Chatbot project preview](og-image.png)
+
 Volt AI Chatbot is an AI receptionist for business websites — in **8 languages**.
 It recovers the enquiries businesses lose outside working hours: it answers
 customers instantly and turns missed questions into name-and-phone leads.
@@ -124,6 +128,19 @@ cd ai-chatbot-small-business
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
+## Development and testing
+
+The public project is built with HTML, CSS and JavaScript and has no install step.
+Run its automated test suite with Node.js:
+
+```bash
+node run-tests.js
+```
+
+GitHub Actions runs the same command on pushes and pull requests. To try the
+browser test page, start the local server above and open
+`http://localhost:8000/tests.html`.
+
 For the full version, point the widget at the private backend with `apiBase`
 (and `businessId`) in `BUSINESS_CONFIG` — see "Embed on a website" below.
 No backend code is included in this public repo.
@@ -205,6 +222,7 @@ Please tell us what you tested, which language you used, and what worked or did 
 - **Suggest an improvement:** [Request a feature](https://github.com/VoltPhantom/ai-chatbot-small-business/issues/new?template=feature_request.yml).
 - **Review the project:** open an issue and describe your real experience with the demo. Please do not post private customer information.
 - **Contribute code:** read [CONTRIBUTING.md](CONTRIBUTING.md), then submit a pull request.
+- **Community standards:** see [Code of Conduct](.github/CODE_OF_CONDUCT.md) and [Security Policy](SECURITY.md).
 - **Support the project:** if it is useful to you, consider giving this repository a ⭐ Star or sharing it with another developer.
 
 This public repository contains the website, demo widget and tests. The production backend is private and is not included here. Do not submit API keys, passwords, phone numbers, customer records or other secrets in issues or pull requests.
